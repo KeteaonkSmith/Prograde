@@ -358,7 +358,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/math/ap-calculus-ab",
-      "pageTitle": "Khan Academy",
+      "pageTitle": "Client Challenge",
       "sourceChanged": false,
       "signals": []
     },
@@ -754,16 +754,8 @@
       "title": "MIT Splash",
       "category": "program",
       "source": "https://esp.mit.edu/learn/Splash/index.html",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://esp.mit.edu/learn/Splash/index.html",
-      "pageTitle": "MIT ESP - Splash!",
-      "sourceChanged": false,
-      "signals": [
-        "Register! Registration Steps Program Details Walk-In Activities 2026 Catalog Navbar Category: Splash Learn Set navbar name/path/description Edit nav",
-        "open to you! Who Can Participate? High school studen ts&nbsp;in grades 9–12 can attend Splash",
-        "Registration The deadline for student&nbsp;registration for Splash 2026 has been extended to November 3! here"
-      ]
+      "reachable": false,
+      "error": "TypeError"
     },
     {
       "id": "Stanford Splash",
@@ -856,8 +848,8 @@
       "pageTitle": "Aspiring Scientists Summer Internship Program (ASSIP) | GMU College of Science",
       "sourceChanged": false,
       "signals": [
-        "apply Tuition and Fees FAQs Prospective 2026 ASSIP Mentors ASSIP News Prior ASSIP Research Support ASSIP K-12 STEM Programs Learning Assistants L",
-        "apply Tuition and Fees FAQs Prospective 2026 ASSIP Mentors ASSIP News Prior ASSIP Research Support ASSIP Gain original, cutting-edge research exp",
+        "apply Tuition and Fees FAQs Prospective 2027 ASSIP Mentors ASSIP News Prior ASSIP Research Support ASSIP K-12 STEM Programs Learning Assistants L",
+        "apply Tuition and Fees FAQs Prospective 2027 ASSIP Mentors ASSIP News Prior ASSIP Research Support ASSIP Gain original, cutting-edge research exp",
         "Application will open on our website on Monday, December 7th, 2026 and close on Friday, February 12th, 2027"
       ]
     },
@@ -1373,12 +1365,16 @@
       "title": "College Scorecard",
       "category": "tool",
       "source": "https://collegescorecard.ed.gov/",
-      "status": 403,
-      "reachable": false,
+      "status": 200,
+      "reachable": true,
       "finalUrl": "https://collegescorecard.ed.gov/",
-      "pageTitle": "ERROR: The request could not be satisfied",
+      "pageTitle": "Home | College Scorecard",
       "sourceChanged": false,
-      "signals": []
+      "signals": [
+        "Application You can learn more about the types of financial aid that are available at StudentAid",
+        "Application for Federal Student Aid (FAFSA®) form",
+        "Application Veterans are eligible for higher education funding through the G"
+      ]
     },
     {
       "id": "FAFSA",
@@ -1703,7 +1699,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/humanities/ap-us-history",
-      "pageTitle": "Khan Academy",
+      "pageTitle": "Client Challenge",
       "sourceChanged": false,
       "signals": []
     },
