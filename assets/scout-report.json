@@ -358,7 +358,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/math/ap-calculus-ab",
-      "pageTitle": "Client Challenge",
+      "pageTitle": "Khan Academy",
       "sourceChanged": false,
       "signals": []
     },
@@ -754,8 +754,16 @@
       "title": "MIT Splash",
       "category": "program",
       "source": "https://esp.mit.edu/learn/Splash/index.html",
-      "reachable": false,
-      "error": "TypeError"
+      "status": 200,
+      "reachable": true,
+      "finalUrl": "https://esp.mit.edu/learn/Splash/index.html",
+      "pageTitle": "MIT ESP - Splash!",
+      "sourceChanged": false,
+      "signals": [
+        "Register! Registration Steps Program Details Walk-In Activities 2026 Catalog Navbar Category: Splash Learn Set navbar name/path/description Edit nav",
+        "open to you! Who Can Participate? High school studen ts&nbsp;in grades 9–12 can attend Splash",
+        "Registration The deadline for student&nbsp;registration for Splash 2026 has been extended to November 3! here"
+      ]
     },
     {
       "id": "Stanford Splash",
@@ -1082,7 +1090,7 @@
       "signals": [
         "Register Today",
         "APPLY NOW - 2027 Application is now open! Tickets &amp; Sponsorships Now Available for AJA 2025—Reserve Your Place! Remembering Our Dear Friend C",
-        "APPLICATION FOR THE 2027 SCHOLARSHIP COMPETITION IS NOW OPEN - ABOUT THE RON BROWN SIGNATURE SCHOLARSHIP The Ron Brown Scholarship honors the legacy of"
+        "application is now closed"
       ]
     },
     {
@@ -1365,16 +1373,12 @@
       "title": "College Scorecard",
       "category": "tool",
       "source": "https://collegescorecard.ed.gov/",
-      "status": 200,
-      "reachable": true,
+      "status": 403,
+      "reachable": false,
       "finalUrl": "https://collegescorecard.ed.gov/",
-      "pageTitle": "Home | College Scorecard",
+      "pageTitle": "ERROR: The request could not be satisfied",
       "sourceChanged": false,
-      "signals": [
-        "Application You can learn more about the types of financial aid that are available at StudentAid",
-        "Application for Federal Student Aid (FAFSA®) form",
-        "Application Veterans are eligible for higher education funding through the G"
-      ]
+      "signals": []
     },
     {
       "id": "FAFSA",
@@ -1486,9 +1490,9 @@
       "pageTitle": "iD Tech Scholarship Programs | 2026",
       "sourceChanged": false,
       "signals": [
+        "Registration is open! Registration is open! Request a Brochure Programs Summer Camps Teen Academies Private Lessons Locations Courses Why iD? Why iD? Hi",
         "application DOES NOT guarantee receiving a scholarship",
-        "Application for 2027 Season (For Individuals) iD Tech is providing scholarship opportunities for underserved students ages 7-19 to experience the world",
-        "apply, submit your Individual application: Apply Now &nbsp; Entries accepted until Noon PT, July 1, 2027"
+        "Application for 2027 Season (For Individuals) iD Tech is providing scholarship opportunities for underserved students ages 7-19 to experience the world"
       ]
     },
     {
@@ -1699,7 +1703,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/humanities/ap-us-history",
-      "pageTitle": "Client Challenge",
+      "pageTitle": "Khan Academy",
       "sourceChanged": false,
       "signals": []
     },
