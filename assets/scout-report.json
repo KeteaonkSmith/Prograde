@@ -2,9 +2,9 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 101,
-    "unreachable": 23,
-    "redirected": 25
+    "reachable": 100,
+    "unreachable": 24,
+    "redirected": 24
   },
   "entries": [
     {
@@ -575,7 +575,7 @@
       "signals": [
         "Apply Choose Your Path First-Year Transfer Pathways Non-Degree Second Bachelor's Requirements First-Year Requirements Transfer Requirements Inter",
         "Application Help How Admission Works Application Workshops Applicant FAQ Admissions Stats Applicant Communities Parents & Families In-State First-Gener",
-        "Apply Visit Campus Get Updates Undergraduate Admissions 901 West Illinois Street Urbana, IL 61801 217-333-0302 Email: admissions@illinois"
+        "Registration Financial Aid Notification International Admitted Students Transfer Course Evaluation Report FAQ Get Updates Counselors myIllini Hide Sideb"
       ]
     },
     {
@@ -599,16 +599,12 @@
       "title": "Stanford AI4ALL",
       "category": "program",
       "source": "https://spcs.stanford.edu/programs/stanford-ai4all",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://ai4all.spcs.stanford.edu/",
-      "pageTitle": "Stanford AI4ALL | Stanford AI4ALL",
-      "sourceChanged": true,
-      "signals": [
-        "Close Join Our Mailing List Contact Us Search Program Details Student Experience AI4ALL Residential AI4ALL Online Admissions Admissions Overview",
-        "Open to current 9th graders, students learn alongside peers from around the globe and explore how AI tools can help make the world a better plac",
-        "Open to current 9th grade students who are passionate about unlocking AI’s potential to make a positive impact and shape the future of computer"
-      ]
+      "status": 403,
+      "reachable": false,
+      "finalUrl": "https://spcs.stanford.edu/programs/stanford-ai4all",
+      "pageTitle": "Just a moment...",
+      "sourceChanged": false,
+      "signals": []
     },
     {
       "id": "MIT Admissions Visit",
@@ -858,7 +854,7 @@
       "signals": [
         "apply Tuition and Fees FAQs Prospective 2027 ASSIP Mentors ASSIP News Prior ASSIP Research Support ASSIP K-12 STEM Programs Learning Assistants L",
         "apply Tuition and Fees FAQs Prospective 2027 ASSIP Mentors ASSIP News Prior ASSIP Research Support ASSIP Gain original, cutting-edge research exp",
-        "Application will open on our website on Monday, December 7th, 2026 and close on Friday, February 12th, 2027"
+        "Application is now open, and will close on Friday, February 12th, 2027 at midnight EST"
       ]
     },
     {
