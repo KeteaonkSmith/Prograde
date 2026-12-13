@@ -94,7 +94,6 @@
       "sourceChanged": false,
       "signals": [
         "Apply to the RSI Program RSI Application FAQs RSI-India International Outreach Global Community USA Biolympiad USABO Portal Teacher Enrichment Pr",
-        "open through 11:59pm E",
         "Apply to RSI High school juniors are eligible"
       ]
     },
@@ -626,8 +625,16 @@
       "title": "Stanford Campus Visit",
       "category": "visit",
       "source": "https://admission.stanford.edu/engage/",
-      "reachable": false,
-      "error": "TypeError"
+      "status": 200,
+      "reachable": true,
+      "finalUrl": "https://admission.stanford.edu/engage/",
+      "pageTitle": "Engage : Stanford University",
+      "sourceChanged": false,
+      "signals": [
+        "Apply Quick Links News &amp; Announcements Application Requirements Tours and Programs Cost of Attendance Admission Volunteers Updates for applic",
+        "Register for a live, virtual \"visit\" Nothing can replace visiting a college campus, but we are happy to offer virtual visit programming for those wh",
+        "registration do so purely for planning purposes"
+      ]
     },
     {
       "id": "Georgia Tech Visit",
@@ -757,16 +764,8 @@
       "title": "Stanford Splash",
       "category": "program",
       "source": "https://stanfordesp.org/",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://stanfordesp.org/",
-      "pageTitle": "Stanford Splash - Welcome",
-      "sourceChanged": false,
-      "signals": [
-        "Register Forgot Password Help Privacy Policy contact us Privacy Policy This is editable text",
-        "Register Directions My Classes Registration Guide Parents Live Teachers Register Ideas Logistics LiveScan My Classes Volunteers Join the Admin FAQ N",
-        "Register Directions My Classes Registration Guide Parents Live Teachers Register Ideas Logistics LiveScan My Classes Volunteers Join the Admin FAQ U"
-      ]
+      "reachable": false,
+      "error": "AbortError"
     },
     {
       "id": "Summer Science Program",
@@ -1502,7 +1501,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://girlswhocode.com/programs/clubs-program",
-      "pageTitle": "Girls Who Code | Clubs",
+      "pageTitle": "Girls Who Code | Join 670,000 Girls Who Code today!",
       "sourceChanged": false,
       "signals": [
         "Apply to Start a Club What&#x27;s a Club? Clubs are free programs for all 3rd-12th graders of any skill level to join a sisterhood of supportive",
