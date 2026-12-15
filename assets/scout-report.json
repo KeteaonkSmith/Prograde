@@ -2,8 +2,8 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 100,
-    "unreachable": 24,
+    "reachable": 99,
+    "unreachable": 25,
     "redirected": 24
   },
   "entries": [
@@ -130,16 +130,12 @@
       "title": "Bank of America Student Leaders",
       "category": "program",
       "source": "https://about.bankofamerica.com/en/making-an-impact/student-leaders",
-      "status": 200,
-      "reachable": true,
+      "status": 403,
+      "reachable": false,
       "finalUrl": "https://about.bankofamerica.com/en/making-an-impact/student-leaders",
-      "pageTitle": "Bank of America Student Leaders®: Internship Program",
+      "pageTitle": "Access Denied",
       "sourceChanged": false,
-      "signals": [
-        "Close Menu What we offer What we offer What we offer Explore all the ways we empower you to move closer to your financial goals for today and tom",
-        "Close Menu Our communities Our communities Our communities We leverage our extensive resources and capabilities to empower communities and people",
-        "Close Menu Working here Working here Working here With over 213,000 employees worldwide, we cultivate an inclusive environment where everyone is"
-      ]
+      "signals": []
     },
     {
       "id": "Harvard Secondary School Program",
@@ -168,9 +164,9 @@
       "pageTitle": "High School | Summer Session",
       "sourceChanged": true,
       "signals": [
-        "Deadline: Early Decision The application deadline for Early Decision is December 14",
-        "Apply now Summer Session Request info Apply now High School JUNE 19 – AUGUST 15, 2027 Study with a dynamic student body from more than 60 countri",
-        "application and eligibility requirements for high school students? As part of the application, you will be asked to supply: transcripts, one essay, and"
+        "Apply now High School JUNE 19 – AUGUST 15, 2027 Study with a dynamic student body from more than 60 countries and earn an official transcript fro",
+        "application and eligibility requirements for high school students? As part of the application, you will be asked to supply: transcripts, one essay, and",
+        "application"
       ]
     },
     {
@@ -818,9 +814,9 @@
       "pageTitle": "RISE Internship/Practicum | Boston University Summer Term",
       "sourceChanged": false,
       "signals": [
-        "Register English Proficiency Requirements Health Records &amp; Medical Insurance Housing &amp; Dining Arriving on Campus Contact Us High School Prog",
+        "Apply Housing &amp; Dining Health &amp; Insurance Requirements Admitted Students FAQ Contact Us Pre-College Programs Academic Immersion High Scho",
         "Registration Current BU Students Visiting US Students Visiting International Students High School Students Adults &amp; Professionals Course Codes &amp;",
-        "application"
+        "Application Applicant Portal Ask a Question RISE Register for January 7 Info Session The Summer Term Pre-College Programs office will be closed for BU'"
       ]
     },
     {
@@ -1484,9 +1480,9 @@
       "pageTitle": "iD Tech Scholarship Programs | 2027",
       "sourceChanged": false,
       "signals": [
-        "Registration is open! Registration is open! Request a Brochure Programs Summer Camps Teen Academies Private Lessons Locations Courses Why iD? Why iD? Hi",
         "application DOES NOT guarantee receiving a scholarship",
-        "Application for 2027 Season (For Individuals) iD Tech is providing scholarship opportunities for underserved students ages 7-19 to experience the world"
+        "Application for 2027 Season (For Individuals) iD Tech is providing scholarship opportunities for underserved students ages 7-19 to experience the world",
+        "apply, submit your Individual application: Apply Now &nbsp; Entries accepted until Noon PT, July 1, 2027"
       ]
     },
     {
@@ -1556,7 +1552,7 @@
       "pageTitle": "Inspirit AI: AI High School Program taught by Stanford/MIT Alums",
       "sourceChanged": false,
       "signals": [
-        "APPLY TO WINTER BREAK PROGRAMS BY DECEMBER 15 Skip to Content Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (Hi",
+        "APPLY TO WINTER BREAK PROGRAMS BY DECEMBER 20 Skip to Content Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (Hi",
         "Apply Now Open Menu Close Menu Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (High School) AI Innovators: Produ",
         "Apply Now Open Menu Close Menu Home Folder: About Back Team Alumni Journeys Impact Folder: Small Group Back AI Scholars: Engineering Lab (High Sc"
       ]
