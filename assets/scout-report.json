@@ -232,9 +232,9 @@
       "pageTitle": "Most Valuable Student",
       "sourceChanged": false,
       "signals": [
-        "Register Login &#160; Menu Donate ELKS HOME WHO WE ARE Who We Are Info and Testimonials Elks History Project History of BPO Elks Elks Video Gallery",
         "application has closed",
-        "application opens on August 1, 2026"
+        "application opens on August 1, 2026",
+        "application"
       ]
     },
     {
