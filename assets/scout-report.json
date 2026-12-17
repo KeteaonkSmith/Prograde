@@ -4,7 +4,7 @@
     "totalResources": 124,
     "reachable": 100,
     "unreachable": 24,
-    "redirected": 24
+    "redirected": 23
   },
   "entries": [
     {
@@ -71,16 +71,8 @@
       "title": "MIT PRIMES / PRIMES-USA",
       "category": "program",
       "source": "https://math.mit.edu/research/highschool/primes/index.php",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://math.mit.edu/research/highschool/primes/index.php",
-      "pageTitle": "PRIMES",
-      "sourceChanged": false,
-      "signals": [
-        "Apply PRIMES-USA PRIMES-USA Apply CrowdMath PRIMES Circle PRIMES Circle Students Say Circle Mentors Papers Apply Yulia's Dream Yulia's Dream 2025",
-        "Apply Other Programs FAQ Contact RSI RSI Past Projects Lecture Series Academics Academics Academic Services Academic Services Forms and Requests",
-        "Apply Other Programs FAQ Contact RSI RSI Past Projects Lecture Series PRIMES: Program for Research in Mathematics, Engineering and Science for Hi"
-      ]
+      "reachable": false,
+      "error": "TypeError"
     },
     {
       "id": "Research Science Institute",
@@ -357,7 +349,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/math/ap-calculus-ab",
-      "pageTitle": "Khan Academy",
+      "pageTitle": "Client Challenge",
       "sourceChanged": false,
       "signals": []
     },
@@ -565,16 +557,12 @@
       "title": "UIUC College Open Houses",
       "category": "visit",
       "source": "https://www.admissions.illinois.edu/visit/open-houses",
-      "status": 404,
-      "reachable": false,
+      "status": 200,
+      "reachable": true,
       "finalUrl": "https://www.admissions.illinois.edu/visit/open-houses",
-      "pageTitle": "Page Not Found | Undergraduate Admissions | Illinois",
+      "pageTitle": "One moment, please...",
       "sourceChanged": false,
-      "signals": [
-        "Apply Choose Your Path First-Year Transfer Pathways Non-Degree Second Bachelor's Requirements First-Year Requirements Transfer Requirements Inter",
-        "Application Help How Admission Works Application Workshops Applicant FAQ Admissions Stats Applicant Communities Parents & Families In-State First-Gener",
-        "Registration Financial Aid Notification International Admitted Students Transfer Course Evaluation Report FAQ Get Updates Counselors myIllini Hide Sideb"
-      ]
+      "signals": []
     },
     {
       "id": "Summer SAIL at University of Oregon",
@@ -691,7 +679,7 @@
       "status": 403,
       "reachable": false,
       "finalUrl": "https://admissions.umich.edu/explore-visit/visit-campus",
-      "pageTitle": "Just a moment...",
+      "pageTitle": "Access Denied",
       "sourceChanged": false,
       "signals": []
     },
@@ -748,16 +736,8 @@
       "title": "MIT Splash",
       "category": "program",
       "source": "https://esp.mit.edu/learn/Splash/index.html",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://esp.mit.edu/learn/Splash/index.html",
-      "pageTitle": "MIT ESP - Splash!",
-      "sourceChanged": false,
-      "signals": [
-        "Register! Registration Steps Program Details Walk-In Activities 2026 Catalog Navbar Category: Splash Learn Set navbar name/path/description Edit nav",
-        "open to you! Who Can Participate? High school studen ts&nbsp;in grades 9–12 can attend Splash",
-        "Registration The deadline for student&nbsp;registration for Splash 2026 has been extended to November 3! here"
-      ]
+      "reachable": false,
+      "error": "TypeError"
     },
     {
       "id": "Stanford Splash",
@@ -895,7 +875,7 @@
       "sourceChanged": false,
       "signals": [
         "Application Portal Faculty And Staff Quick Links Toggle navigation Search Search Search Enter the terms you wish to search for",
-        "Registration Type of Student Registration Dates Session Dates Deadlines Courses Course Spotlight Online Courses Course Offerings Summer Minors Programs",
+        "Registration Type of Student Registration Dates Session Dates Deadlines Courses Course Preview Course Spotlight Online Courses Summer Minors Programs Ov",
         "Application Portal Faculty And Staff Quick links Housing Financial Aid BARC Office of the Registrar Basic Needs Research Mentorship Program Research Me"
       ]
     },
@@ -984,16 +964,12 @@
       "title": "LEDA Scholars",
       "category": "program",
       "source": "https://ledascholars.org/our-program/",
-      "status": 200,
+      "status": 202,
       "reachable": true,
       "finalUrl": "https://ledascholars.org/our-program/",
-      "pageTitle": "What We Do | LEDA",
+      "pageTitle": "",
       "sourceChanged": false,
-      "signals": [
-        "Close The Need The Need Exceptional students from low-income backgrounds have unequal access to the top-tier colleges that cultivate most of our",
-        "Close What We Do What We Do LEDA runs the LEDA Scholars Program, the LEDA Career Network, and the LEDA Policy Project",
-        "Close Impact Impact A look at LEDA Scholars since our inception in 2003"
-      ]
+      "signals": []
     },
     {
       "id": "Matriculate",
@@ -1076,16 +1052,12 @@
       "title": "Ron Brown Scholar Program",
       "category": "scholarship",
       "source": "https://ronbrown.org/apply/ron-brown-scholarship/",
-      "status": 200,
+      "status": 202,
       "reachable": true,
-      "finalUrl": "https://ronbrown.org/ron-brown-scholarship/",
-      "pageTitle": "The Ron Brown Signature Scholarship &#8211; Ron Brown Scholar Program",
-      "sourceChanged": true,
-      "signals": [
-        "Register Today",
-        "APPLY NOW - 2027 Application is now open! Tickets &amp; Sponsorships Now Available for AJA 2025—Reserve Your Place! Remembering Our Dear Friend C",
-        "application is now closed"
-      ]
+      "finalUrl": "https://ronbrown.org/apply/ron-brown-scholarship/",
+      "pageTitle": "",
+      "sourceChanged": false,
+      "signals": []
     },
     {
       "id": "Hispanic Scholarship Fund",
@@ -1211,10 +1183,10 @@
       "title": "Science Olympiad",
       "category": "competition",
       "source": "https://www.soinc.org/",
-      "status": 200,
+      "status": 202,
       "reachable": true,
       "finalUrl": "https://www.soinc.org/",
-      "pageTitle": "Science Olympiad",
+      "pageTitle": "",
       "sourceChanged": false,
       "signals": []
     },
@@ -1367,12 +1339,16 @@
       "title": "College Scorecard",
       "category": "tool",
       "source": "https://collegescorecard.ed.gov/",
-      "status": 403,
-      "reachable": false,
+      "status": 200,
+      "reachable": true,
       "finalUrl": "https://collegescorecard.ed.gov/",
-      "pageTitle": "ERROR: The request could not be satisfied",
+      "pageTitle": "Home | College Scorecard",
       "sourceChanged": false,
-      "signals": []
+      "signals": [
+        "Application You can learn more about the types of financial aid that are available at StudentAid",
+        "Application for Federal Student Aid (FAFSA®) form",
+        "Application Resources for Veterans View the GI Bill Benefits and Outcomes page for more information on academic and financial outcomes of veterans"
+      ]
     },
     {
       "id": "FAFSA",
@@ -1596,7 +1572,7 @@
       "pageTitle": "AWS Educate - Cloud Skills for Education- AWS",
       "sourceChanged": false,
       "signals": [
-        "open weight model for agentic work Best of AWS re:Invent Register free for 60+ top sessions and live Q&amp;A on December 15 Automated reasoning",
+        "open weight model for agentic work Now free on demand Watch top curated sessions from anywhere in nine languages Automated reasoning AWS Greenli",
         "Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tec",
         "open weight model for software engineering and agentic workflows Amazon EC2 Secure and resizable compute capacity for virtually any workload Wha"
       ]
@@ -1697,7 +1673,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/humanities/ap-us-history",
-      "pageTitle": "Khan Academy",
+      "pageTitle": "Client Challenge",
       "sourceChanged": false,
       "signals": []
     },
@@ -1802,9 +1778,9 @@
       "pageTitle": "Students - Scholarship America",
       "sourceChanged": false,
       "signals": [
+        "application system is down",
         "apply for scholarships and pay for college",
-        "application",
-        "apply for right now, and what’s opening soon"
+        "application"
       ]
     }
   ]
