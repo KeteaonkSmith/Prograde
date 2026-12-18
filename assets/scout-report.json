@@ -4,7 +4,7 @@
     "totalResources": 124,
     "reachable": 99,
     "unreachable": 25,
-    "redirected": 24
+    "redirected": 25
   },
   "entries": [
     {
@@ -536,12 +536,13 @@
       "source": "https://engineering.purdue.edu/AAE/academics/undergraduate/Visit",
       "status": 200,
       "reachable": true,
-      "finalUrl": "https://engineering.purdue.edu/AAE/academics/undergraduate/Visit",
+      "finalUrl": "https://engineering.purdue.edu/AAE/academics/undergraduate/visit",
       "pageTitle": "Visit - School of Aeronautics and Astronautics - Purdue University",
-      "sourceChanged": false,
+      "sourceChanged": true,
       "signals": [
-        "Open Positions in AAE Academics Academics Prospective Students Undergraduate Program Space Engineering Certificate Graduate Program Online Gradu",
-        "Registration Course Information Reserve a Room Research Research Research Areas and Expertise Centers of Excellence Apollo 11 Postdoctoral Fellowship AA"
+        "Open Positions in AAE Academics Prospective Students Undergraduate Program Graduate Program Online Graduate Education Student Organizations Inte",
+        "Registration Course Information Reserve a Room Research Research Areas and Expertise Centers of Excellence Apollo 11 Postdoctoral Fellowship AAE Safety",
+        "opens in a new window) X (formerly Twitter) (opens in a new window) YouTube (opens in a new window) Instagram (opens in a new window) Pinterest ("
       ]
     },
     {
@@ -625,16 +626,8 @@
       "title": "Stanford Campus Visit",
       "category": "visit",
       "source": "https://admission.stanford.edu/engage/",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://admission.stanford.edu/engage/",
-      "pageTitle": "Engage : Stanford University",
-      "sourceChanged": false,
-      "signals": [
-        "Apply Quick Links News &amp; Announcements Application Requirements Tours and Programs Cost of Attendance Admission Volunteers Updates for applic",
-        "Register for a live, virtual \"visit\" Nothing can replace visiting a college campus, but we are happy to offer virtual visit programming for those wh",
-        "registration do so purely for planning purposes"
-      ]
+      "reachable": false,
+      "error": "TypeError"
     },
     {
       "id": "Georgia Tech Visit",
@@ -912,7 +905,7 @@
       "signals": [
         "Apply Leadership Seminars Session I: June 19 - June 30, 2027 Session II: July 10 - July 21, 2027 Apply Leadership Seminars is a competitive, 10-d",
         "Application are live",
-        "Register here for the 2027 All Program Webinar on December 17, 2026 at 7pm ET Check out the 2026 All Program Recorded Webinar AI and Global Business"
+        "apply what I learn to real world problems and issues"
       ]
     },
     {
@@ -968,8 +961,16 @@
       "title": "SAMS at Carnegie Mellon",
       "category": "program",
       "source": "https://www.cmu.edu/pre-college/academic-programs/sams.html",
-      "reachable": false,
-      "error": "TypeError"
+      "status": 200,
+      "reachable": true,
+      "finalUrl": "https://www.cmu.edu/pre-college/academic-programs/sams.html",
+      "pageTitle": "Summer Academy for Math and Science - Pre-College Programs - Carnegie Mellon University",
+      "sourceChanged": false,
+      "signals": [
+        "application preparation",
+        "apply collaborative learning strategies by engaging in group tutoring and academic coaching offered through the Student Academic Success Center",
+        "Application Essay SAMS offers a writing course to help students develop their Common App essays, recognizing that not having a strong draft can be a ma"
+      ]
     },
     {
       "id": "LEDA Scholars",
