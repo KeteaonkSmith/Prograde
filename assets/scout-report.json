@@ -2,9 +2,9 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 99,
-    "unreachable": 25,
-    "redirected": 24
+    "reachable": 100,
+    "unreachable": 24,
+    "redirected": 25
   },
   "entries": [
     {
@@ -797,8 +797,16 @@
       "title": "COSMOS",
       "category": "program",
       "source": "https://cosmos-ucop.ucdavis.edu/",
-      "reachable": false,
-      "error": "AbortError"
+      "status": 200,
+      "reachable": true,
+      "finalUrl": "https://cosmos-ucop.ucdavis.edu/app/main",
+      "pageTitle": "Welcome to COSMOS - COSMOS Platform",
+      "sourceChanged": true,
+      "signals": [
+        "Apply to COSMOS Application and Payment Basics Dates &amp; Deadlines Program Fees Financial Assistance Residential Life Statewide Policies and Pr",
+        "DEADLINE FOR ALL APPLICATION MATERIALS: FEBRUARY 5, 2027, 11:59 PM COSMOS is Limited to California High-School Students Only ** COSMOS is a full res",
+        "apply to ONE of the listed University of California’s COSMOS campuses — UC Davis, UC Irvine, UC Los Angeles, UC Merced, UC San Diego, and UC Sant"
+      ]
     },
     {
       "id": "Boston University RISE",
