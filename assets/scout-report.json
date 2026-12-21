@@ -2,9 +2,9 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 100,
-    "unreachable": 24,
-    "redirected": 26
+    "reachable": 99,
+    "unreachable": 25,
+    "redirected": 25
   },
   "entries": [
     {
@@ -168,9 +168,9 @@
       "pageTitle": "High School | Summer Session",
       "sourceChanged": true,
       "signals": [
-        "Apply now High School JUNE 19 – AUGUST 15, 2027 Study with a dynamic student body from more than 60 countries and earn an official transcript fro",
-        "application and eligibility requirements for high school students? As part of the application, you will be asked to supply: transcripts, one essay, and",
-        "application"
+        "open online, the Summer Session office is closed and will reopen on January 4, 2027",
+        "deadline is January 20",
+        "apply early"
       ]
     },
     {
@@ -1252,14 +1252,8 @@
       "title": "picoCTF",
       "category": "hackathon",
       "source": "https://picoctf.org/",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://cylabacademy.org/",
-      "pageTitle": "CyLab Security Academy",
-      "sourceChanged": true,
-      "signals": [
-        "open one at a time and stay open when you come back"
-      ]
+      "reachable": false,
+      "error": "TypeError"
     },
     {
       "id": "National Cyber League",
@@ -1559,7 +1553,7 @@
       "pageTitle": "Inspirit AI: AI High School Program taught by Stanford/MIT Alums",
       "sourceChanged": false,
       "signals": [
-        "APPLY TO WINTER BREAK PROGRAMS BY DECEMBER 20 Skip to Content Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (Hi",
+        "APPLY BY DECEMBER 31 Skip to Content Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (High School) AI Innovators:",
         "Apply Now Open Menu Close Menu Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (High School) AI Innovators: Produ",
         "Apply Now Open Menu Close Menu Home Folder: About Back Team Alumni Journeys Impact Folder: Small Group Back AI Scholars: Engineering Lab (High Sc"
       ]
