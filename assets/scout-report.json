@@ -4,7 +4,7 @@
     "totalResources": 124,
     "reachable": 100,
     "unreachable": 24,
-    "redirected": 25
+    "redirected": 26
   },
   "entries": [
     {
@@ -168,9 +168,9 @@
       "pageTitle": "High School | Summer Session",
       "sourceChanged": true,
       "signals": [
-        "application",
         "Apply now High School JUNE 19 – AUGUST 15, 2027 Study with a dynamic student body from more than 60 countries and earn an official transcript fro",
-        "application and eligibility requirements for high school students? As part of the application, you will be asked to supply: transcripts, one essay, and"
+        "application and eligibility requirements for high school students? As part of the application, you will be asked to supply: transcripts, one essay, and",
+        "application"
       ]
     },
     {
@@ -1254,10 +1254,12 @@
       "source": "https://picoctf.org/",
       "status": 200,
       "reachable": true,
-      "finalUrl": "https://picoctf.org/",
-      "pageTitle": "picoCTF.org is now CyLab Security Academy",
-      "sourceChanged": false,
-      "signals": []
+      "finalUrl": "https://cylabacademy.org/",
+      "pageTitle": "CyLab Security Academy",
+      "sourceChanged": true,
+      "signals": [
+        "open one at a time and stay open when you come back"
+      ]
     },
     {
       "id": "National Cyber League",
