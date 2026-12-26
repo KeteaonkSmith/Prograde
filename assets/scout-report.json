@@ -1376,8 +1376,14 @@
       "title": "FAFSA",
       "category": "tool",
       "source": "https://studentaid.gov/h/apply-for-aid/fafsa",
+      "status": 403,
       "reachable": false,
-      "error": "AbortError"
+      "finalUrl": "https://studentaid.gov/h/apply-for-aid/fafsa",
+      "pageTitle": "Access Denied",
+      "sourceChanged": false,
+      "signals": [
+        "apply&#45;for&#45;aid&#47;fafsa\" on this server"
+      ]
     },
     {
       "id": "Common App",
