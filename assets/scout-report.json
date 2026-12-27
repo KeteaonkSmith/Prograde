@@ -2,8 +2,8 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 99,
-    "unreachable": 25,
+    "reachable": 100,
+    "unreachable": 24,
     "redirected": 25
   },
   "entries": [
@@ -290,8 +290,12 @@
       "title": "Conrad Challenge",
       "category": "competition",
       "source": "https://www.conradchallenge.org/",
-      "reachable": false,
-      "error": "TypeError"
+      "status": 200,
+      "reachable": true,
+      "finalUrl": "https://www.conradchallenge.org/",
+      "pageTitle": "",
+      "sourceChanged": false,
+      "signals": []
     },
     {
       "id": "National History Day",
@@ -1376,14 +1380,8 @@
       "title": "FAFSA",
       "category": "tool",
       "source": "https://studentaid.gov/h/apply-for-aid/fafsa",
-      "status": 403,
       "reachable": false,
-      "finalUrl": "https://studentaid.gov/h/apply-for-aid/fafsa",
-      "pageTitle": "Access Denied",
-      "sourceChanged": false,
-      "signals": [
-        "apply&#45;for&#45;aid&#47;fafsa\" on this server"
-      ]
+      "error": "AbortError"
     },
     {
       "id": "Common App",
@@ -1559,7 +1557,7 @@
       "pageTitle": "Inspirit AI: AI High School Program taught by Stanford/MIT Alums",
       "sourceChanged": false,
       "signals": [
-        "APPLY BY DECEMBER 31 Skip to Content Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (High School) AI Innovators:",
+        "Apply by December 31 for Spring 2027 Cohort Skip to Content Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (High",
         "Apply Now Open Menu Close Menu Home About Team Alumni Journeys Impact Small Group AI Scholars: Engineering Lab (High School) AI Innovators: Produ",
         "Apply Now Open Menu Close Menu Home Folder: About Back Team Alumni Journeys Impact Folder: Small Group Back AI Scholars: Engineering Lab (High Sc"
       ]
