@@ -2,9 +2,9 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 99,
-    "unreachable": 25,
-    "redirected": 25
+    "reachable": 98,
+    "unreachable": 26,
+    "redirected": 24
   },
   "entries": [
     {
@@ -1619,15 +1619,12 @@
       "title": "Codecademy Free Courses",
       "category": "course",
       "source": "https://www.codecademy.com/catalog/all",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://www.codecademy.com/catalog",
-      "pageTitle": "Catalog Home | Codecademy",
-      "sourceChanged": true,
-      "signals": [
-        "Open source PHP Professional skills Python R Ruby SQL Swift Web design Web development For business Where do I begin? Trending subjects &amp; la",
-        "open-source programming language supported by Google! Checker Dense Beginner Friendly"
-      ]
+      "status": 503,
+      "reachable": false,
+      "finalUrl": "https://www.codecademy.com/catalog/all",
+      "pageTitle": "We’ll be back soon | Codecademy",
+      "sourceChanged": false,
+      "signals": []
     },
     {
       "id": "Anki",
