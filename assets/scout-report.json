@@ -2,8 +2,8 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 100,
-    "unreachable": 24,
+    "reachable": 98,
+    "unreachable": 26,
     "redirected": 23
   },
   "entries": [
@@ -12,8 +12,14 @@
       "title": "CyberPatriot",
       "category": "hackathon",
       "source": "https://www.uscyberpatriot.org/competition/Competition-Overview/competition-overview",
+      "status": 404,
       "reachable": false,
-      "error": "TypeError"
+      "finalUrl": "https://www.uscyberpatriot.org/competition/Competition-Overview/competition-overview",
+      "pageTitle": "Page not found &#8211; CyberPatriot",
+      "sourceChanged": false,
+      "signals": [
+        "Register Now Primary Menu --> CyberPatriot Competition Competition Overview Competition Schedule Competition Fees Getting Started New Coach Resource"
+      ]
     },
     {
       "id": "Congressional App Challenge",
@@ -65,16 +71,8 @@
       "title": "MIT PRIMES / PRIMES-USA",
       "category": "program",
       "source": "https://math.mit.edu/research/highschool/primes/index.php",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://math.mit.edu/research/highschool/primes/index.php",
-      "pageTitle": "PRIMES",
-      "sourceChanged": false,
-      "signals": [
-        "Apply PRIMES-USA PRIMES-USA Apply CrowdMath PRIMES Circle PRIMES Circle Students Say Circle Mentors Papers Apply Yulia's Dream Yulia's Dream 2025",
-        "Apply Other Programs FAQ Contact RSI RSI Past Projects Lecture Series Academics Academics Academic Services Academic Services Forms and Requests",
-        "Apply Other Programs FAQ Contact RSI RSI Past Projects Lecture Series PRIMES: Program for Research in Mathematics, Engineering and Science for Hi"
-      ]
+      "reachable": false,
+      "error": "TypeError"
     },
     {
       "id": "Research Science Institute",
@@ -739,16 +737,8 @@
       "title": "MIT Splash",
       "category": "program",
       "source": "https://esp.mit.edu/learn/Splash/index.html",
-      "status": 200,
-      "reachable": true,
-      "finalUrl": "https://esp.mit.edu/learn/Splash/index.html",
-      "pageTitle": "MIT ESP - Splash!",
-      "sourceChanged": false,
-      "signals": [
-        "Register! Registration Steps Program Details Walk-In Activities 2026 Catalog Navbar Category: Splash Learn Set navbar name/path/description Edit nav",
-        "open to you! Who Can Participate? High school studen ts&nbsp;in grades 9–12 can attend Splash",
-        "Registration The deadline for student&nbsp;registration for Splash 2026 has been extended to November 3! here"
-      ]
+      "reachable": false,
+      "error": "TypeError"
     },
     {
       "id": "Stanford Splash",
@@ -1082,8 +1072,8 @@
       "sourceChanged": true,
       "signals": [
         "Apply toggle menu Home 2026 HSF Scholar Program Application 2026 HSF Scholar Program Application Status: Closed Sign in to apply Start Profile Av",
-        "Deadline February 15 2026 Finalist Phase March 2026 Selection June 2026 Documents June - November 2026 Awards Fall 2026 HSF Scholar Benefits As an H",
-        "apply for all Scholar Conferences including, the National Leadership Conference, STEM Summit, Finance Conference, and the Sports, Media, &amp; En"
+        "Deadline February 15 2027 Finalist Phase March 2027 Selection June 2027 Documents June - October 2027 Awards Fall 2027 HSF SCHOLAR BENEFITS Recognit",
+        "open to students of all backgrounds who demonstrate a commitment to advancing the educational and professional success of the Hispanic community"
       ]
     },
     {
