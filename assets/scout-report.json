@@ -2,8 +2,8 @@
   "siteUrl": "https://keteaonksmith.github.io/Prograde",
   "summary": {
     "totalResources": 124,
-    "reachable": 97,
-    "unreachable": 27,
+    "reachable": 98,
+    "unreachable": 26,
     "redirected": 24
   },
   "entries": [
@@ -71,8 +71,16 @@
       "title": "MIT PRIMES / PRIMES-USA",
       "category": "program",
       "source": "https://math.mit.edu/research/highschool/primes/index.php",
-      "reachable": false,
-      "error": "TypeError"
+      "status": 200,
+      "reachable": true,
+      "finalUrl": "https://math.mit.edu/research/highschool/primes/index.php",
+      "pageTitle": "PRIMES",
+      "sourceChanged": false,
+      "signals": [
+        "Apply PRIMES-USA PRIMES-USA Apply CrowdMath PRIMES Circle PRIMES Circle Students Say Circle Mentors Papers Apply Yulia's Dream Yulia's Dream 2025",
+        "Apply Other Programs FAQ Contact RSI RSI Past Projects Lecture Series Academics Academics Academic Services Academic Services Forms and Requests",
+        "Apply Other Programs FAQ Contact RSI RSI Past Projects Lecture Series PRIMES: Program for Research in Mathematics, Engineering and Science for Hi"
+      ]
     },
     {
       "id": "Research Science Institute",
@@ -349,7 +357,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/math/ap-calculus-ab",
-      "pageTitle": "Client Challenge",
+      "pageTitle": "Khan Academy",
       "sourceChanged": false,
       "signals": []
     },
@@ -657,7 +665,7 @@
       "sourceChanged": false,
       "signals": [
         "Close Welcome! We welcome you to visit UC Berkeley! We offer in-person, virtual, and self-guided campus tours, highlight campus attractions to vi",
-        "Open Berkeley Accessibility Statement Nondiscrimination Policy Statement Privacy Statement Copyright © 2026 UC Regents; all rights reserved Back"
+        "Open Berkeley Accessibility Statement Nondiscrimination Policy Statement Privacy Statement Copyright © 2027 UC Regents; all rights reserved Back"
       ]
     },
     {
@@ -741,8 +749,16 @@
       "title": "MIT Splash",
       "category": "program",
       "source": "https://esp.mit.edu/learn/Splash/index.html",
-      "reachable": false,
-      "error": "TypeError"
+      "status": 200,
+      "reachable": true,
+      "finalUrl": "https://esp.mit.edu/learn/Splash/index.html",
+      "pageTitle": "MIT ESP - Splash!",
+      "sourceChanged": false,
+      "signals": [
+        "Register! Registration Steps Program Details Walk-In Activities 2026 Catalog Navbar Category: Splash Learn Set navbar name/path/description Edit nav",
+        "open to you! Who Can Participate? High school studen ts&nbsp;in grades 9–12 can attend Splash",
+        "Registration The deadline for student&nbsp;registration for Splash 2026 has been extended to November 3! here"
+      ]
     },
     {
       "id": "Stanford Splash",
@@ -851,7 +867,7 @@
       "pageTitle": "There is a problem. (Error 404) | Texas Tech",
       "sourceChanged": false,
       "signals": [
-        "Open Records Requests © 2026 &nbsp;Texas Tech University Oct 2, 2025 &nbsp;2:27 PM -->"
+        "Open Records Requests © 2027 &nbsp;Texas Tech University Oct 2, 2025 &nbsp;2:27 PM -->"
       ]
     },
     {
@@ -1348,16 +1364,12 @@
       "title": "College Scorecard",
       "category": "tool",
       "source": "https://collegescorecard.ed.gov/",
-      "status": 200,
-      "reachable": true,
+      "status": 403,
+      "reachable": false,
       "finalUrl": "https://collegescorecard.ed.gov/",
-      "pageTitle": "Home | College Scorecard",
+      "pageTitle": "ERROR: The request could not be satisfied",
       "sourceChanged": false,
-      "signals": [
-        "Application You can learn more about the types of financial aid that are available at StudentAid",
-        "Application for Federal Student Aid (FAFSA®) form",
-        "Application Resources for Veterans View the GI Bill Benefits and Outcomes page for more information on academic and financial outcomes of veterans"
-      ]
+      "signals": []
     },
     {
       "id": "FAFSA",
@@ -1680,7 +1692,7 @@
       "status": 200,
       "reachable": true,
       "finalUrl": "https://www.khanacademy.org/humanities/ap-us-history",
-      "pageTitle": "Client Challenge",
+      "pageTitle": "Khan Academy",
       "sourceChanged": false,
       "signals": []
     },
